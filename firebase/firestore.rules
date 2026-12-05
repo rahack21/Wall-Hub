@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Anyone can browse wallpapers; only the console / Admin SDK can add or edit them.
+    match /wallpapers/{wallpaperId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

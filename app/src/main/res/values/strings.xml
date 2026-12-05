@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WallHub</string>
+    <string name="widget_name">WallHub – Today\'s pick</string>
+    <string name="widget_description">A fresh 4K wallpaper every day</string>
+</resources>

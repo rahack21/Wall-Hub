@@ -1,0 +1,187 @@
+[
+  {
+    "id": "sample-1015",
+    "title": "River Valley",
+    "category": "Nature",
+    "imageUrl": "https://picsum.photos/id/1015/3840/2160",
+    "thumbUrl": "https://picsum.photos/id/1015/640/360",
+    "width": 3840,
+    "height": 2160,
+    "tags": [
+      "river",
+      "mountains",
+      "green"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1018",
+    "title": "Misty Peaks",
+    "category": "Nature",
+    "imageUrl": "https://picsum.photos/id/1018/2160/3840",
+    "thumbUrl": "https://picsum.photos/id/1018/540/960",
+    "width": 2160,
+    "height": 3840,
+    "tags": [
+      "mountains",
+      "fog"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1016",
+    "title": "Canyon Light",
+    "category": "Nature",
+    "imageUrl": "https://picsum.photos/id/1016/2160/3840",
+    "thumbUrl": "https://picsum.photos/id/1016/540/960",
+    "width": 2160,
+    "height": 3840,
+    "tags": [
+      "canyon",
+      "desert",
+      "warm"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1036",
+    "title": "Winter Woods",
+    "category": "Nature",
+    "imageUrl": "https://picsum.photos/id/1036/2560/1440",
+    "thumbUrl": "https://picsum.photos/id/1036/640/360",
+    "width": 2560,
+    "height": 1440,
+    "tags": [
+      "snow",
+      "forest",
+      "cold"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1039",
+    "title": "Falling Water",
+    "category": "Nature",
+    "imageUrl": "https://picsum.photos/id/1039/2160/3840",
+    "thumbUrl": "https://picsum.photos/id/1039/540/960",
+    "width": 2160,
+    "height": 3840,
+    "tags": [
+      "waterfall",
+      "forest"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1043",
+    "title": "Quiet Street",
+    "category": "City",
+    "imageUrl": "https://picsum.photos/id/1043/1440/2560",
+    "thumbUrl": "https://picsum.photos/id/1043/540/960",
+    "width": 1440,
+    "height": 2560,
+    "tags": [
+      "street",
+      "urban"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1067",
+    "title": "City Lines",
+    "category": "City",
+    "imageUrl": "https://picsum.photos/id/1067/3840/2160",
+    "thumbUrl": "https://picsum.photos/id/1067/640/360",
+    "width": 3840,
+    "height": 2160,
+    "tags": [
+      "skyline",
+      "buildings"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1031",
+    "title": "Concrete Grid",
+    "category": "City",
+    "imageUrl": "https://picsum.photos/id/1031/2160/3840",
+    "thumbUrl": "https://picsum.photos/id/1031/540/960",
+    "width": 2160,
+    "height": 3840,
+    "tags": [
+      "architecture",
+      "pattern"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1041",
+    "title": "Soft Ocean",
+    "category": "Ocean",
+    "imageUrl": "https://picsum.photos/id/1041/3840/2160",
+    "thumbUrl": "https://picsum.photos/id/1041/640/360",
+    "width": 3840,
+    "height": 2160,
+    "tags": [
+      "sea",
+      "waves",
+      "blue"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1053",
+    "title": "Shoreline",
+    "category": "Ocean",
+    "imageUrl": "https://picsum.photos/id/1053/1080/1920",
+    "thumbUrl": "https://picsum.photos/id/1053/540/960",
+    "width": 1080,
+    "height": 1920,
+    "tags": [
+      "beach",
+      "sand"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1062",
+    "title": "Calm Tones",
+    "category": "Minimal",
+    "imageUrl": "https://picsum.photos/id/1062/2160/3840",
+    "thumbUrl": "https://picsum.photos/id/1062/540/960",
+    "width": 2160,
+    "height": 3840,
+    "tags": [
+      "minimal",
+      "clean"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  },
+  {
+    "id": "sample-1060",
+    "title": "Warm Grain",
+    "category": "Minimal",
+    "imageUrl": "https://picsum.photos/id/1060/2560/1440",
+    "thumbUrl": "https://picsum.photos/id/1060/640/360",
+    "width": 2560,
+    "height": 1440,
+    "tags": [
+      "texture",
+      "minimal",
+      "warm"
+    ],
+    "author": "Lorem Picsum",
+    "featuredDate": null
+  }
+]

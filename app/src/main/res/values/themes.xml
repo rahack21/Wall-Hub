@@ -1,0 +1,10 @@
+<resources>
+    <color name="splash_background">#FF0E0F13</color>
+    <color name="ic_launcher_background">#FF5B4BDB</color>
+
+    <style name="Theme.WallHub" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

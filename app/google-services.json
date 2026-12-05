@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443922863673",
+    "project_id": "wall-hub-97eb2",
+    "storage_bucket": "wall-hub-97eb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443922863673:android:8b467f4cbd260d87369fe8",
+        "android_client_info": {
+          "package_name": "com.wallhub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuvsZkiE28veFvsokVXmyrHfRC7x4o2cU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

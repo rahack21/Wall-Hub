@@ -4,6 +4,11 @@ on:
   push:
     branches: [main, master]
     tags: ["v*"]          # e.g. git tag v1.0.0 && git push --tags  -> GitHub Release with APK
+    paths-ignore:         # adding wallpapers or docs doesn't need a new APK
+      - "uploads/**"
+      - "tools/**"
+      - "firebase/**"
+      - "**.md"
   pull_request:
   workflow_dispatch:       # "Run workflow" button in the Actions tab
 

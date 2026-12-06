@@ -1,0 +1,9 @@
+{
+  "name": "wallhub-uploader",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "cloudinary": "^2.5.1",
+    "firebase-admin": "^13.0.0"
+  }
+}

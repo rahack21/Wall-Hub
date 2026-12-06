@@ -155,11 +155,6 @@ fun FeaturedHero(wallpaper: Wallpaper, onClick: () -> Unit, modifier: Modifier =
                 Spacer(Modifier.size(4.dp))
                 Text("Today's pick", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onPrimary)
             }
-            Spacer(Modifier.height(8.dp))
-            Text(wallpaper.title, style = MaterialTheme.typography.headlineSmall, color = Color.White, fontWeight = FontWeight.SemiBold)
-            if (wallpaper.author.isNotBlank()) {
-                Text("by ${wallpaper.author} · ${wallpaper.qualityLabel}", style = MaterialTheme.typography.bodyMedium, color = Color.White.copy(alpha = 0.8f))
-            }
         }
     }
 }
